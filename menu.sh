@@ -37,6 +37,7 @@ while true; do
     echo " [6] Iniciar servidor Paper"
     echo " [7] Configurar Git"
     echo " [8] Configurar SSH"
+    echo " [9] Instalar Firefox"
     echo " [0] Sair"
     echo ""
     echo "======================================"
@@ -67,6 +68,7 @@ while true; do
         6) executar "servers/paper/start.sh" ;;
         7) executar "scripts/setup-git.sh" ;;
         8) executar "scripts/setup-ssh.sh" ;;
+        9) executar "scripts/install-firefox.sh" ;;
         0)
             echo "Saindo do Chrome Linux Setup..."
             exit 0
